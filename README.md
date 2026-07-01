@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="mushrooms" src="https://github.com/user-attachments/assets/4eba94a4-ae49-45dc-b61e-e88f29e5b178" /># Blender
+# Blender
 Blender projects
 
 Workshop

@@ -12,3 +12,6 @@ Terminal
 
 Mushrooms
 <img width="1920" height="1080" alt="mushrooms" src="https://github.com/user-attachments/assets/4ca39056-f9f2-467f-91f4-b2dbba0ab466" />
+
+Barrels
+<img width="1920" height="1080" alt="barrels" src="https://github.com/user-attachments/assets/df94a846-3e49-4f3a-81dc-948e5fec13b8" />
